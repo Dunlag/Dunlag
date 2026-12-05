@@ -2,6 +2,10 @@
 
 Aquí vive todo lo que voy construyendo y practicando: webs, herramientas de terminal, plugins y algún experimento raro con React y TypeScript. Pasa, toca y no te asustes 
 
+Además de webs, monto flujos de trabajo con varios agentes de IA: un bot orquestador que reparte tareas a bots de proyecto y workers, con Claude Code y modelos locales (LM Studio + OpenCode).
+
+> **EN** · Front-end developer from Málaga, Spain. I also build multi-agent workflows: an orchestrator bot that delegates to project bots and workers across Claude Code and local LLMs (LM Studio + OpenCode), plus the tooling around them.
+
 🌐 **Portfolio:** [dunlag.github.io/fernando](https://dunlag.github.io/fernando/)
 📍 Málaga, España · 
 📫 [LinkedIn](https://www.linkedin.com/in/fernandopinillavalbuena/) · [fernando.pinilla85@gmail.com](mailto:fernando.pinilla85@gmail.com)
@@ -14,6 +18,15 @@ Aquí vive todo lo que voy construyendo y practicando: webs, herramientas de ter
 Dominio     →  HTML5  ·  CSS3  ·  JavaScript ES6+  ·  Tailwind CSS  ·  Bootstrap  ·  PHP  ·  WordPress
 Proyectos propios →  React  ·  TypeScript  ·  Zustand  ·  Vite  ·  Vitest  ·  GSAP  ·  Node.js  ·  Electron  ·  Rust (Tauri)  ·  Go
 ```
+
+---
+
+## IA y agentes · AI & agents
+
+| Proyecto | Qué es · What it is |
+|----------|---------------------|
+| [Colmena](https://github.com/Dunlag/colmena) | Plugin de Orca: grafo en vivo de mis bots y workers · Orca plugin: live graph of my agents |
+| [plugins-opencode](https://github.com/Dunlag/plugins-opencode) | Escudo de seguridad web para agentes con IA local · Web-content shield for local AI agents |
 
 ---
 
