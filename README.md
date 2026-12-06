@@ -38,6 +38,7 @@ Proyectos propios →  React  ·  TypeScript  ·  Zustand  ·  Vite  ·  Vitest 
 | [Portfolio](https://github.com/Dunlag/fernando) | React 18 · TypeScript · Zustand · GSAP | [▶ Ver](https://dunlag.github.io/fernando/) |
 | [Autostart Workspaces](https://github.com/Dunlag/omarchy-autostart-workspaces) | QML · Bash · Hyprland | [Ficha del plugin](https://plugins.omarchy.org/plugin.html?id=io.github.dunlag.autostart-workspaces) |
 | [ESCROW](https://github.com/Dunlag/escrow) | Go · Bubble Tea | Juego de estrategia espacial para terminal (en desarrollo) |
+| [Conversor de imagen](https://github.com/Dunlag/conversor-de-imagen) | Rust · Tauri 2 · JS | App de escritorio: comprime, convierte y redimensiona imágenes por lotes |
 | [Toldos Venecianos](https://github.com/Dunlag/toldos-venecianos-landing) | React 18 · CSS | [▶ Ver](https://dunlag.github.io/toldos-venecianos-landing/) |
 | [ascii-header-cli](https://github.com/Dunlag/ascii-header-cli) | TypeScript · Node.js | CLI tool |
 | [Proyectos UI](https://github.com/Dunlag/Proyectos-con-HTML-CSS-y-JS) | HTML · CSS · JS vanilla | Dark mode, slider, modales… |
